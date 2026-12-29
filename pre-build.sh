@@ -7,3 +7,4 @@ echo "Found board dir: $BOARD_DIR"
 
 mkdir -p padavan-ng/trunk/configs/boards/TP-LINK/TL_C20-V4
 cp -rf "$BOARD_DIR"/* padavan-ng/trunk/configs/boards/TP-LINK/TL_C20-V4/
+rm -rf /tmp/c20src
