@@ -1,3 +1,6 @@
+sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/local/share/powershell
+df -h
+
 U="https://github.com"
 R="xmurph/padavan-ng.git"
 git clone --depth 1 "$U/$R" /tmp/c20src
