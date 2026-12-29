@@ -1,4 +1,6 @@
 sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/local/share/powershell
+sudo docker system prune -af || :
+sudo apt-get clean
 df -h
 
 U="https://github.com"
